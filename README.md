@@ -4,6 +4,8 @@
 
 Creates an API Gateway REST API that directly publishes incoming HTTP requests to an SNS topic, enabling serverless event ingestion with built-in throttling and authentication.
 
+Companion post: [Analytics Pipeline to Event Ingestion](https://cloudless.sh/log/terraform-aws-rest-api-sns-proxy/) on the cloudless blog: the browser automation project that called for a direct API Gateway to SNS proxy.
+
 ## Features
 
 - **Direct SNS Integration**: API Gateway publishes directly to SNS without Lambda
@@ -299,3 +301,5 @@ No requirements.
 ## License
 
 MIT License - see [LICENSE](LICENSE) file for details.
+
+<img src="https://ql4b.net/p.gif?s=readme&i=terraform-aws-restapi-sns-proxy" width="1" height="1" alt="">
